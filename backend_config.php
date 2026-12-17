@@ -6,7 +6,16 @@ define('EVERSHOP_ASSET_BASE_URL', rtrim(EVERSHOP_BASE_URL, '/'));
 define('EVERSHOP_API_BASE_URL', rtrim(EVERSHOP_BASE_URL, '/') . '/api');
 // Catalog API (categories, product listings, product details) and its images.
 // Override per environment with the NIVIS_CATALOG_API_BASE_URL environment variable.
-define('NIVIS_CATALOG_API_BASE_URL', rtrim(getenv('NIVIS_CATALOG_API_BASE_URL') ?: 'http://localhost/nivisbackend/', '/') . '/');
+$catalogApiUrl = getenv('NIVIS_CATALOG_API_BASE_URL');
+if ($catalogApiUrl === false || trim((string) $catalogApiUrl) === '') {
+    $requestHost = strtolower((string) ($_SERVER['HTTP_HOST'] ?? ''));
+    $hostname = strtolower((string) parse_url('//' . $requestHost, PHP_URL_HOST));
+    $isLocalHost = in_array($hostname, ['localhost', '127.0.0.1', '::1'], true);
+    $catalogApiUrl = $isLocalHost
+        ? 'http://localhost/nivisbackend/'
+        : 'https://nivislabsbackend.bhavicreations.com/';
+}
+define('NIVIS_CATALOG_API_BASE_URL', rtrim(trim((string) $catalogApiUrl), '/') . '/');
 // Shared secret the storefront sends to the backend's customer-account API
 // (api/customers.php). Set the same NIVIS_STOREFRONT_KEY on both servers.
 define('NIVIS_STOREFRONT_KEY', (string) (getenv('NIVIS_STOREFRONT_KEY') ?: ''));

@@ -18,7 +18,7 @@
 
     if (window.NivisCatalog) return;
 
-    var DEFAULT_BASE_URL = 'http://localhost/nivisbackend/';
+    var DEFAULT_BASE_URL = 'https://nivislabsbackend.bhavicreations.com/';
     var PAGE_LIMIT = 100;      // Largest page the API allows.
     var MAX_PAGES = 50;        // Safety stop when following has_more.
     var REQUEST_TIMEOUT_MS = 15000;
