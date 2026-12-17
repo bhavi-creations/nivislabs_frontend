@@ -1,0 +1,60 @@
+.nivis-price-pair {
+    display: inline-flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 3px 8px;
+    max-width: 100%;
+    line-height: 1.4;
+}
+.nivis-price-reference {
+    color: var(--nivis-muted, #59636b);
+    font-size: .82em;
+    font-weight: 400;
+    text-decoration: line-through;
+    white-space: nowrap;
+}
+.nivis-price-current {
+    color: #c7a66a;
+    white-space: nowrap;
+}
+.nivis-price-off {
+    align-self: center;
+    padding: 1px 6px;
+    border-radius: 4px;
+    background: #075563;
+    color: #fff;
+    font-size: 10px;
+    font-weight: 700;
+    line-height: 1.5;
+    white-space: nowrap;
+}
+.nivis-theme .price-row { flex-wrap: wrap; }
+.nivis-search-result__price {
+    margin-top: 3px;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--nivis-gold, #edc58e);
+}
+.nivis-cart-item {
+    display: grid;
+    grid-template-columns: 60px minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 8px 12px;
+}
+.nivis-cart-item__image,
+.nivis-checkout-item__image { grid-row: span 2; }
+.nivis-cart-item__copy { grid-column: 2 / -1; }
+.nivis-cart-item__total,
+.nivis-checkout-item__total { grid-column: 2; }
+.nivis-cart-item__remove { grid-column: 3; }
+.nivis-checkout-item {
+    display: grid;
+    grid-template-columns: 64px minmax(0, 1fr);
+    align-items: start;
+    gap: 8px 16px;
+}
+.nivis-cart-item__copy,
+.nivis-checkout-item__copy {
+    min-width: 0;
+    overflow-wrap: anywhere;
+}

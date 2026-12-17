@@ -1,0 +1,183 @@
+/* Account Dashboard drawer (navbar account icon) and Login / Sign Up dialog. */
+.nivis-account-drawer.offcanvas {
+    --bs-offcanvas-width: 460px;
+    background: #075563;
+    color: #fff;
+    border-left: 1px solid rgba(237, 197, 142, 0.33);
+}
+
+.nivis-account-drawer .offcanvas-header {
+    align-items: flex-start;
+    padding: 28px 24px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.13);
+}
+
+.nivis-account-drawer__eyebrow {
+    margin: 0;
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: #fff;
+}
+
+.nivis-account-drawer__title {
+    margin: 10px 0 0;
+    font-size: 28px;
+    font-weight: 700;
+    color: #fff;
+}
+
+.nivis-account-drawer .offcanvas-body {
+    padding: 24px;
+}
+
+.nivis-account-drawer__panel {
+    padding: 22px 20px;
+    background: #06606f;
+    border: 1px solid rgba(255, 255, 255, 0.13);
+    border-radius: 12px;
+}
+
+.nivis-account-drawer__panel h3 {
+    margin: 0 0 14px;
+    font-size: 22px;
+    font-weight: 700;
+    color: #fff;
+    overflow-wrap: anywhere;
+}
+
+.nivis-account-drawer__panel p {
+    margin: 0 0 18px;
+    color: #fff;
+}
+
+.nivis-account-drawer__panel dl {
+    margin: 0 0 20px;
+}
+
+.nivis-account-drawer__panel dt {
+    margin-top: 14px;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.75);
+}
+
+.nivis-account-drawer__panel dd {
+    margin: 4px 0 0;
+    color: #fff;
+    overflow-wrap: anywhere;
+}
+
+.nivis-account-drawer__action {
+    display: block;
+    width: 100%;
+    margin-top: 12px;
+    padding: 13px;
+    border: 1px solid transparent;
+    border-radius: 7px;
+    background: linear-gradient(105deg, #f4dbb6, #d99f59);
+    color: #06243a;
+    font-weight: 700;
+    text-align: center;
+}
+
+.nivis-account-drawer__action--secondary {
+    background: transparent;
+    border-color: #fff;
+    color: #fff;
+}
+
+.nivis-account-drawer__action:hover {
+    filter: brightness(1.05);
+}
+
+.nivis-account-drawer__action--secondary:hover {
+    background: rgba(255, 255, 255, 0.08);
+}
+
+.nivis-account-drawer__action:focus-visible,
+.nivis-account-drawer .btn-close:focus-visible {
+    outline: 2px solid #edc58e;
+    outline-offset: 2px;
+    box-shadow: none;
+}
+
+.nivis-account-drawer__action:disabled {
+    opacity: 0.7;
+}
+
+#accountMenuButton {
+    position: relative;
+}
+
+#accountMenuButton.is-signed-in::before {
+    content: "";
+    position: absolute;
+    top: 6px;
+    right: 6px;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #2e9d5b;
+}
+
+.nivis-account-modal .modal-content {
+    border: 0;
+}
+
+.nivis-account-tabs {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    border-bottom: 1px solid #e3e3e3;
+}
+
+.nivis-account-tab {
+    padding: 10px;
+    border: 0;
+    border-bottom: 2px solid transparent;
+    background: none;
+    font-weight: 600;
+    color: #5f6b76;
+}
+
+.nivis-account-tab.active {
+    color: #0a2b4a;
+    border-bottom-color: #0a2b4a;
+}
+
+/* The site's global heading and text colours would turn these gold; the drawer keeps them white. */
+#accountDrawer .nivis-account-drawer__eyebrow,
+#accountDrawer .nivis-account-drawer__title,
+#accountDrawer .nivis-account-drawer__panel h3,
+#accountDrawer .nivis-account-drawer__panel p,
+#accountDrawer .nivis-account-drawer__panel dd {
+    color: #fff !important;
+}
+
+#accountDrawer .nivis-account-drawer__panel dt {
+    color: rgba(255, 255, 255, 0.75) !important;
+}
+
+#accountDrawer .nivis-account-drawer__panel h3 {
+    font-size: 24px;
+}
+
+#accountDrawer .nivis-account-drawer__panel p {
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 1.6;
+}
+
+#accountDrawer .nivis-account-drawer__action {
+    font-family: inherit;
+    font-size: 17px !important;
+    font-weight: 700 !important;
+    letter-spacing: 0;
+    text-transform: none;
+    color: #06243a;
+}
+
+#accountDrawer .nivis-account-drawer__action--secondary {
+    color: #fff;
+}

@@ -1,0 +1,29 @@
+User-agent: *
+Allow: /
+
+Disallow: /admin
+Disallow: /cart
+Disallow: /checkout
+Disallow: /login
+Disallow: /register
+Disallow: /account
+Disallow: /dashboard
+Disallow: /track-order
+Disallow: /search
+Disallow: /logout
+Disallow: /payment
+Disallow: /order-success
+Disallow: /order-confirmation
+Disallow: /forgot_password
+Disallow: /reset_password
+Disallow: /check_login
+Disallow: /whatsapp_otp
+Disallow: /verify_razorpay_payment
+Disallow: /create_razorpay_order
+Disallow: /create_shiprocket_order
+Disallow: /evershop_cart
+Disallow: /cache/
+Disallow: /private/
+Disallow: /storage/
+
+Sitemap: https://nivislabs.in/sitemap.xml

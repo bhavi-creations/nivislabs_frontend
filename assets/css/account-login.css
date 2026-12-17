@@ -1,0 +1,162 @@
+﻿body.nivis-login {
+    background: var(--nivis-page);
+    color: var(--nivis-text);
+    font-family: Arial, sans-serif;
+    padding: 40px 20px
+}
+
+.nivis-login .card {
+    background: var(--nivis-panel);
+    border: 1px solid var(--nivis-border);
+    box-shadow: var(--nivis-shadow);
+    max-width: 490px;
+    border-radius: 16px;
+    padding: 36px
+}
+
+.nivis-login .brand {
+    text-align: center;
+    color: var(--nivis-teal)
+}
+
+.nivis-login .brand img {
+    width: 185px;
+    max-width: 80%;
+    height: auto
+}
+
+.nivis-login h1 {
+    color: var(--nivis-text);
+    font-weight: 600
+}
+
+.nivis-login p {
+    color: var(--nivis-muted)
+}
+
+.nivis-login label {
+    color: var(--nivis-text)
+}
+
+.nivis-login input,
+.nivis-login textarea,
+.nivis-login select {
+    background: var(--nivis-surface-deep);
+    color: var(--nivis-text);
+    border: 1px solid var(--nivis-border);
+    color-scheme: light
+}
+
+.nivis-login input:focus,
+.nivis-login textarea:focus,
+.nivis-login select:focus {
+    border-color: var(--nivis-gold);
+    outline-color: var(--nivis-gold)
+}
+
+.nivis-login .tabs a {
+    color: var(--nivis-teal);
+    border-color: var(--nivis-border)
+}
+
+.nivis-login .tabs a.active,
+.nivis-login button,
+.nivis-login .continue {
+    background: var(--nivis-button);
+    color: #fff;
+    border-color: var(--nivis-gold)
+}
+
+.nivis-login .message {
+    background: var(--nivis-surface);
+    color: var(--nivis-text);
+    border: 1px solid var(--nivis-border)
+}
+
+.nivis-login #otp-step {
+    margin-top: 16px
+}
+
+.nivis-login #otp-step label {
+    margin-top: 0
+}
+
+.nivis-login #otp-message {
+    margin: 12px 0 0;
+    font-size: 13px
+}
+
+.nivis-login button:disabled {
+    opacity: .65;
+    cursor: wait
+}
+
+.nivis-login .error {
+    background: #fff0ed;
+    color: #982f24;
+    border-color: #f1c1b9
+}
+
+.nivis-login .hint {
+    line-height: 1.7;
+    font-size: 12px
+}
+
+@media(max-width:480px) {
+    body.nivis-login {
+        padding: 20px 12px
+    }
+
+    .nivis-login .card {
+        padding: 26px 22px
+    }
+}
+
+.nivis-login select {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    font: inherit;
+}
+
+.nivis-login :is(input, textarea, select):focus {
+    outline: 2px solid var(--nivis-gold);
+    outline-offset: 2px
+}
+
+.nivis-login .password-field {
+    position: relative
+}
+
+.nivis-login .password-field input {
+    width: 100%;
+    padding-right: 48px
+}
+
+.nivis-login .password-toggle {
+    position: absolute;
+    top: 50%;
+    right: 8px;
+    transform: translateY(-50%);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    padding: 0;
+    margin: 0 !important;
+    background: transparent !important;
+    border: 0 !important;
+    color: var(--nivis-text) !important;
+    cursor: pointer
+}
+
+.nivis-login .password-toggle i {
+    font-size: 18px;
+    line-height: 1
+}
+
+.nivis-login .password-toggle:focus-visible {
+    outline: 2px solid var(--nivis-gold);
+    outline-offset: 1px
+}

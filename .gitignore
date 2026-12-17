@@ -1,0 +1,17 @@
+shiprocket_config.local.php
+storage/shiprocket/
+cache/shiprocket/
+cache/catalog-raw-*.json
+cache/catalog-*.lock
+cache/catalog-search-*.json
+
+# Local secrets and server-only credentials
+.env
+shiprocket_config.php
+shiprocket_config.local.php
+contact_mail.local.php
+
+# macOS resource-fork metadata
+__MACOSX/
+.DS_Store
+
